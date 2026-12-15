@@ -1,0 +1,76 @@
+{
+  "model_source": "modelscope-cache",
+  "model_id": "ZhipuAI/CogVideoX-2b",
+  "model_snapshot_path": "/mnt/workspace/model-cache/models/ZhipuAI--CogVideoX-2b/snapshots/master",
+  "model_revision": "master (not pinned)",
+  "prompt": "A bright red sports car drives from left to right on a dark wet asphalt road at night. Blue neon lights reflect in puddles. The camera is stationary. The scene has vibrant red and blue colors.",
+  "seed": 42,
+  "steps": 50,
+  "generate_seconds": 251.63,
+  "peak_vram_allocated_gib": 1.816,
+  "versions": {
+    "torch": "2.13.0",
+    "diffusers": "0.40.0",
+    "transformers": "5.16.1",
+    "modelscope": "1.40.1",
+    "imageio": "2.37.4",
+    "imageio-ffmpeg": "0.4.9"
+  },
+  "latent_stats": {
+    "shape": [
+      1,
+      13,
+      16,
+      60,
+      90
+    ],
+    "dtype": "torch.float16",
+    "finite": true,
+    "min": -4.5390625,
+    "max": 4.56640625,
+    "mean": 0.002386455424129963,
+    "std": 1.3571085929870605
+  },
+  "vae_dtype": "torch.float32",
+  "decode_seconds": 23.83,
+  "decoded_stats": {
+    "shape": [
+      1,
+      3,
+      49,
+      480,
+      720
+    ],
+    "dtype": "torch.float32",
+    "finite": true,
+    "min": -1.4786310195922852,
+    "max": 1.3553531169891357,
+    "mean": -0.8855234980583191,
+    "std": 0.33002495765686035
+  },
+  "sample_frame_stats": [
+    {
+      "index": 0,
+      "min": 0,
+      "max": 255,
+      "std": 42.793
+    },
+    {
+      "index": 24,
+      "min": 0,
+      "max": 255,
+      "std": 41.768
+    },
+    {
+      "index": 48,
+      "min": 0,
+      "max": 255,
+      "std": 43.937
+    }
+  ],
+  "output_path": "/mnt/workspace/day09_cogvideox_contrast42_recovered.mp4",
+  "output_bytes": 926403,
+  "encoded_frame_count": 49,
+  "fps": 8,
+  "valid_nonblank_video": true
+}

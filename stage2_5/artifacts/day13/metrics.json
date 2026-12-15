@@ -1,0 +1,122 @@
+{
+  "action-only": {
+    "lambda_future": 0.0,
+    "shuffle_actions": false,
+    "action_loss_mean": 0.0006497225724160672,
+    "action_loss_std": 0.00018048208129333156,
+    "future_loss_mean": 0.24105241298675537,
+    "future_loss_std": 0.07028726350395245,
+    "runs": [
+      {
+        "action_loss": 0.0008706522057764232,
+        "future_loss": 0.20056599378585815
+      },
+      {
+        "action_loss": 0.0005551670328713953,
+        "future_loss": 0.381041020154953
+      },
+      {
+        "action_loss": 0.0006006567273288965,
+        "future_loss": 0.2161841094493866
+      },
+      {
+        "action_loss": 0.0008343647932633758,
+        "future_loss": 0.19816789031028748
+      },
+      {
+        "action_loss": 0.00038777210284024477,
+        "future_loss": 0.20930305123329163
+      }
+    ]
+  },
+  "joint": {
+    "lambda_future": 1.0,
+    "shuffle_actions": false,
+    "action_loss_mean": 0.0006954058655537665,
+    "action_loss_std": 6.071485734419595e-05,
+    "future_loss_mean": 0.0010775484144687653,
+    "future_loss_std": 0.0005949662361014377,
+    "runs": [
+      {
+        "action_loss": 0.0006600306369364262,
+        "future_loss": 0.0005464490386657417
+      },
+      {
+        "action_loss": 0.0006879561697132885,
+        "future_loss": 0.0021747946739196777
+      },
+      {
+        "action_loss": 0.0006137395976111293,
+        "future_loss": 0.000703906815033406
+      },
+      {
+        "action_loss": 0.0007944356766529381,
+        "future_loss": 0.0007305259350687265
+      },
+      {
+        "action_loss": 0.0007208672468550503,
+        "future_loss": 0.0012320656096562743
+      }
+    ]
+  },
+  "joint-shuffled": {
+    "lambda_future": 1.0,
+    "shuffle_actions": true,
+    "action_loss_mean": 0.19330462515354158,
+    "action_loss_std": 0.04347291640640088,
+    "future_loss_mean": 0.0011675673071295024,
+    "future_loss_std": 0.0006346048408685391,
+    "runs": [
+      {
+        "action_loss": 0.24714425206184387,
+        "future_loss": 0.0006932899705134332
+      },
+      {
+        "action_loss": 0.24490930140018463,
+        "future_loss": 0.00231329002417624
+      },
+      {
+        "action_loss": 0.15169194340705872,
+        "future_loss": 0.0005067960009910166
+      },
+      {
+        "action_loss": 0.16909825801849365,
+        "future_loss": 0.0010220138356089592
+      },
+      {
+        "action_loss": 0.15367937088012695,
+        "future_loss": 0.0013024467043578625
+      }
+    ]
+  },
+  "future-heavy": {
+    "lambda_future": 100.0,
+    "shuffle_actions": false,
+    "action_loss_mean": 0.0018135433085262776,
+    "action_loss_std": 0.0003144400192817314,
+    "future_loss_mean": 0.0013060257537290455,
+    "future_loss_std": 0.0005253500908578785,
+    "runs": [
+      {
+        "action_loss": 0.00185384601354599,
+        "future_loss": 0.0008453251793980598
+      },
+      {
+        "action_loss": 0.0018786989385262132,
+        "future_loss": 0.002282126108184457
+      },
+      {
+        "action_loss": 0.0014617608394473791,
+        "future_loss": 0.0009451098740100861
+      },
+      {
+        "action_loss": 0.0015278017381206155,
+        "future_loss": 0.0010380565654486418
+      },
+      {
+        "action_loss": 0.00234560901299119,
+        "future_loss": 0.0014195110416039824
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "video_shape": [
+    1,
+    1,
+    8,
+    32,
+    32
+  ],
+  "latent_shape": [
+    1,
+    4,
+    4,
+    16,
+    16
+  ],
+  "reconstruction_shape": [
+    1,
+    1,
+    8,
+    32,
+    32
+  ],
+  "start_mse": 0.24610430002212524,
+  "end_mse": 3.57471776624152e-08,
+  "latent_over_input": 0.5,
+  "compression_factor": 2.0,
+  "patch_table": [
+    {
+      "patch": [
+        1,
+        4,
+        4
+      ],
+      "token_count": 512,
+      "token_dim": 16,
+      "round_trip_max_error": 0.0
+    },
+    {
+      "patch": [
+        2,
+        8,
+        8
+      ],
+      "token_count": 64,
+      "token_dim": 128,
+      "round_trip_max_error": 0.0
+    },
+    {
+      "patch": [
+        4,
+        8,
+        8
+      ],
+      "token_count": 32,
+      "token_dim": 256,
+      "round_trip_max_error": 0.0
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "seed": 83,
+  "num_steps": 100,
+  "conditions": {
+    "0": "left",
+    "1": "right",
+    "2": "up",
+    "3": "down"
+  },
+  "model_parameters": 6465,
+  "start_loss": 0.9990875720977783,
+  "end_loss": 0.18230819702148438,
+  "correct_condition_mse": 0.042604029178619385,
+  "shuffled_condition_mse": 0.04254594072699547,
+  "noise_levels": [
+    {
+      "timestep": 0,
+      "alpha_bar": 0.9998999834060669,
+      "artifact": "stage2_5/artifacts/day08/noisy_t000.gif"
+    },
+    {
+      "timestep": 50,
+      "alpha_bar": 0.5203049182891846,
+      "artifact": "stage2_5/artifacts/day08/noisy_t050.gif"
+    },
+    {
+      "timestep": 99,
+      "alpha_bar": 0.07823432236909866,
+      "artifact": "stage2_5/artifacts/day08/noisy_t099.gif"
+    }
+  ],
+  "loss_curve": "stage2_5/artifacts/day08/loss_curve.svg",
+  "denoising_artifacts": [
+    "stage2_5/artifacts/day08/denoise_t099.gif",
+    "stage2_5/artifacts/day08/denoise_t066.gif",
+    "stage2_5/artifacts/day08/denoise_t033.gif",
+    "stage2_5/artifacts/day08/denoise_t000.gif"
+  ]
+}

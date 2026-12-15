@@ -1,0 +1,23 @@
+{
+  "evidence_level": "L0-audit",
+  "repository": "https://github.com/NVlabs/cosmos-policy",
+  "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+  "checkpoint": "nvidia/Cosmos-Policy-LIBERO-Predict2-2B",
+  "device": "Windows AMD64; audit only",
+  "task": "LIBERO-10 interface audit; no model execution",
+  "seed": 15,
+  "command": "read pinned README.md, SETUP.md, LIBERO.md and checkpoint model card",
+  "input_shapes": {},
+  "output_shapes": {},
+  "output_finite": null,
+  "output_min": null,
+  "output_max": null,
+  "runtime_seconds": null,
+  "peak_vram_gb": null,
+  "episodes": null,
+  "successes": null,
+  "artifact_paths": [],
+  "package_versions": {},
+  "notes": "L0 only; no Cosmos Policy checkpoint downloaded or executed. The available RTX 3060 Laptop GPU has 6 GiB VRAM; the reviewed README specifies 6.8 GB for LIBERO inference. Output and performance fields intentionally left empty.",
+  "success_rate": null
+}

@@ -1,0 +1,128 @@
+{
+  "seed": 107,
+  "samples_per_action": 100,
+  "dataset_size": 400,
+  "transition_feature_shape": [
+    400,
+    2
+  ],
+  "action_order": {
+    "0": "up",
+    "1": "down",
+    "2": "left",
+    "3": "right"
+  },
+  "centroids": [
+    [
+      -1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      -1.0
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "confusion_matrix": [
+    [
+      100,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      100,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      100,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      100
+    ]
+  ],
+  "purity_by_code": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "code_to_action": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "code_to_direction": [
+    "up",
+    "down",
+    "left",
+    "right"
+  ],
+  "interventions": [
+    {
+      "code": 0,
+      "centroid": [
+        -1.0,
+        0.0
+      ],
+      "next_position": [
+        7,
+        8
+      ],
+      "artifact": "stage2_5/artifacts/day10/code_0.png"
+    },
+    {
+      "code": 1,
+      "centroid": [
+        1.0,
+        0.0
+      ],
+      "next_position": [
+        9,
+        8
+      ],
+      "artifact": "stage2_5/artifacts/day10/code_1.png"
+    },
+    {
+      "code": 2,
+      "centroid": [
+        0.0,
+        -1.0
+      ],
+      "next_position": [
+        8,
+        7
+      ],
+      "artifact": "stage2_5/artifacts/day10/code_2.png"
+    },
+    {
+      "code": 3,
+      "centroid": [
+        0.0,
+        1.0
+      ],
+      "next_position": [
+        8,
+        9
+      ],
+      "artifact": "stage2_5/artifacts/day10/code_3.png"
+    }
+  ],
+  "combined_artifact": "stage2_5/artifacts/day10/interventions.png"
+}

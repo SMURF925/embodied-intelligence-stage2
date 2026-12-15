@@ -1,0 +1,65 @@
+{
+  "corpus": "Hamlet, Act 3, Scene 1 excerpt (public domain)",
+  "config": {
+    "vocab_size": 336,
+    "d_model": 48,
+    "num_heads": 4,
+    "num_layers": 2,
+    "mlp_ratio": 4
+  },
+  "parameters": 72768,
+  "token_count": 1680,
+  "seq_len": 32,
+  "batch_size": 16,
+  "optimizer": "AdamW",
+  "learning_rate": 0.003,
+  "seed": 31,
+  "loss_checkpoints": [
+    {
+      "step": 0,
+      "loss": 45.54450988769531
+    },
+    {
+      "step": 10,
+      "loss": 10.595294952392578
+    },
+    {
+      "step": 50,
+      "loss": 0.07614713162183762
+    },
+    {
+      "step": 100,
+      "loss": 0.01461084745824337
+    },
+    {
+      "step": 200,
+      "loss": 0.007959183305501938
+    }
+  ],
+  "checkpoint": "stage2_5/artifacts/day05/tiny_gpt.pt",
+  "reload_max_error": 0.0,
+  "samples": [
+    {
+      "temperature": 0.5,
+      "top_k": 5,
+      "text": "To be, or not to be, that is the question:\nWhether 'tis nobler in the mind to suffer\nThe slings and arrows of outrageous fortune,\nOr to take arms against a sea of troubles,\nAnd by o"
+    },
+    {
+      "temperature": 0.8,
+      "top_k": 20,
+      "text": "To be, or not to be, that is the question:\nWhether 'tis nobler in the mind to suffer\nThe slings and arrows of outrageous fortune,\nOr to take arms against a sea of troubles,\nAnd by o"
+    },
+    {
+      "temperature": 1.2,
+      "top_k": null,
+      "text": "To be, or not to be, that is the question:\nWhether 'tis nobler in the mind to suffer\nThe slings and arrows of outrageous fortune,\nOr to take arms against a sea of troubles,\nAnd by o"
+    }
+  ],
+  "failure_sample": {
+    "prompt": "To be",
+    "temperature": 0.5,
+    "top_k": 5,
+    "text": "To bet to be, that is the question:\nWhether 'tis nobler in the min",
+    "observation": "prompt ends on a BPE boundary absent from training"
+  }
+}

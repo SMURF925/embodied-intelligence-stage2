@@ -1,0 +1,178 @@
+{
+  "single_step": {
+    "unprotected": {
+      "action": 3.0,
+      "model_score": 5.0,
+      "real_score": -1.0,
+      "uncertainty": 4.0
+    },
+    "bounded": {
+      "action": 1.0,
+      "model_score": -1.0,
+      "real_score": -1.0,
+      "uncertainty": 0.0
+    },
+    "uncertainty-aware": {
+      "action": 1.0,
+      "model_score": -1.0,
+      "real_score": -1.0,
+      "uncertainty": 0.0
+    }
+  },
+  "traces": {
+    "unprotected": [
+      {
+        "state": 0.0,
+        "action": 3.0,
+        "next_state": 1.0,
+        "model_score": 5.0,
+        "real_score": -1.0,
+        "uncertainty": 4.0
+      },
+      {
+        "state": 1.0,
+        "action": 3.0,
+        "next_state": 2.0,
+        "model_score": 6.0,
+        "real_score": -0.0,
+        "uncertainty": 4.0
+      },
+      {
+        "state": 2.0,
+        "action": -3.0,
+        "next_state": 1.0,
+        "model_score": 5.0,
+        "real_score": -1.0,
+        "uncertainty": 4.0
+      },
+      {
+        "state": 1.0,
+        "action": 3.0,
+        "next_state": 2.0,
+        "model_score": 6.0,
+        "real_score": -0.0,
+        "uncertainty": 4.0
+      }
+    ],
+    "bounded": [
+      {
+        "state": 0.0,
+        "action": 1.0,
+        "next_state": 1.0,
+        "model_score": -1.0,
+        "real_score": -1.0,
+        "uncertainty": 0.0
+      },
+      {
+        "state": 1.0,
+        "action": 1.0,
+        "next_state": 2.0,
+        "model_score": 0.0,
+        "real_score": -0.0,
+        "uncertainty": 0.0
+      },
+      {
+        "state": 2.0,
+        "action": -4.470348358154297e-08,
+        "next_state": 2.0,
+        "model_score": 0.0,
+        "real_score": -0.0,
+        "uncertainty": 0.0
+      },
+      {
+        "state": 2.0,
+        "action": -4.470348358154297e-08,
+        "next_state": 2.0,
+        "model_score": 0.0,
+        "real_score": -0.0,
+        "uncertainty": 0.0
+      }
+    ],
+    "uncertainty-aware": [
+      {
+        "state": 0.0,
+        "action": 1.0,
+        "next_state": 1.0,
+        "model_score": -1.0,
+        "real_score": -1.0,
+        "uncertainty": 0.0
+      },
+      {
+        "state": 1.0,
+        "action": 1.0,
+        "next_state": 2.0,
+        "model_score": 0.0,
+        "real_score": -0.0,
+        "uncertainty": 0.0
+      },
+      {
+        "state": 2.0,
+        "action": -4.470348358154297e-08,
+        "next_state": 2.0,
+        "model_score": 0.0,
+        "real_score": -0.0,
+        "uncertainty": 0.0
+      },
+      {
+        "state": 2.0,
+        "action": -4.470348358154297e-08,
+        "next_state": 2.0,
+        "model_score": 0.0,
+        "real_score": -0.0,
+        "uncertainty": 0.0
+      }
+    ]
+  },
+  "beta_sweep": {
+    "0.0": {
+      "first_action": 3.0,
+      "states_after_steps": [
+        1.0,
+        2.0,
+        1.0,
+        2.0
+      ],
+      "final_state": 2.0
+    },
+    "0.5": {
+      "first_action": 3.0,
+      "states_after_steps": [
+        1.0,
+        2.0,
+        1.0,
+        2.0
+      ],
+      "final_state": 2.0
+    },
+    "1.0": {
+      "first_action": 3.0,
+      "states_after_steps": [
+        1.0,
+        2.0,
+        1.0,
+        2.0
+      ],
+      "final_state": 2.0
+    },
+    "2.0": {
+      "first_action": 1.0,
+      "states_after_steps": [
+        1.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "final_state": 2.0
+    },
+    "4.0": {
+      "first_action": 1.0,
+      "states_after_steps": [
+        1.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "final_state": 2.0
+    }
+  }
+}

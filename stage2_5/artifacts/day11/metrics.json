@@ -1,0 +1,505 @@
+{
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "pretrain_samples": 1200,
+  "pretrain_steps": 80,
+  "action_steps": 20,
+  "short_budget": {
+    "action_samples": 16,
+    "action_steps": 1,
+    "runs": [
+      {
+        "seed": 11,
+        "action_samples": 16,
+        "action_steps": 1,
+        "direct_accuracy": 0.22100000083446503,
+        "pretrained_accuracy": 0.0,
+        "direct_failure": {
+          "obs": [
+            0.46687138080596924,
+            0.7874400615692139
+          ],
+          "language_id": 1,
+          "target_action": 1,
+          "predicted_action": 0
+        },
+        "pretrained_failure": {
+          "obs": [
+            0.46687138080596924,
+            0.7874400615692139
+          ],
+          "language_id": 1,
+          "target_action": 1,
+          "predicted_action": 3
+        }
+      },
+      {
+        "seed": 23,
+        "action_samples": 16,
+        "action_steps": 1,
+        "direct_accuracy": 0.25049999356269836,
+        "pretrained_accuracy": 0.2529999911785126,
+        "direct_failure": {
+          "obs": [
+            0.9418865442276001,
+            0.7380198240280151
+          ],
+          "language_id": 2,
+          "target_action": 2,
+          "predicted_action": 1
+        },
+        "pretrained_failure": {
+          "obs": [
+            0.9315778613090515,
+            0.7249757051467896
+          ],
+          "language_id": 1,
+          "target_action": 1,
+          "predicted_action": 2
+        }
+      },
+      {
+        "seed": 37,
+        "action_samples": 16,
+        "action_steps": 1,
+        "direct_accuracy": 0.29499998688697815,
+        "pretrained_accuracy": 0.2529999911785126,
+        "direct_failure": {
+          "obs": [
+            0.06242227554321289,
+            0.7729503512382507
+          ],
+          "language_id": 3,
+          "target_action": 3,
+          "predicted_action": 1
+        },
+        "pretrained_failure": {
+          "obs": [
+            0.06242227554321289,
+            0.7729503512382507
+          ],
+          "language_id": 3,
+          "target_action": 3,
+          "predicted_action": 0
+        }
+      },
+      {
+        "seed": 53,
+        "action_samples": 16,
+        "action_steps": 1,
+        "direct_accuracy": 0.2540000081062317,
+        "pretrained_accuracy": 0.49300000071525574,
+        "direct_failure": {
+          "obs": [
+            0.6755493879318237,
+            0.6299929022789001
+          ],
+          "language_id": 1,
+          "target_action": 1,
+          "predicted_action": 2
+        },
+        "pretrained_failure": {
+          "obs": [
+            0.6755493879318237,
+            0.6299929022789001
+          ],
+          "language_id": 1,
+          "target_action": 1,
+          "predicted_action": 2
+        }
+      },
+      {
+        "seed": 71,
+        "action_samples": 16,
+        "action_steps": 1,
+        "direct_accuracy": 0.25850000977516174,
+        "pretrained_accuracy": 0.0,
+        "direct_failure": {
+          "obs": [
+            0.45944535732269287,
+            0.6692061424255371
+          ],
+          "language_id": 3,
+          "target_action": 3,
+          "predicted_action": 2
+        },
+        "pretrained_failure": {
+          "obs": [
+            0.45944535732269287,
+            0.6692061424255371
+          ],
+          "language_id": 3,
+          "target_action": 3,
+          "predicted_action": 0
+        }
+      }
+    ],
+    "direct": {
+      "mean": 0.2557999789714813,
+      "std": 0.026392702013254166
+    },
+    "pretrained": {
+      "mean": 0.19979998469352722,
+      "std": 0.20704275369644165
+    }
+  },
+  "latent_pretrain_accuracy": {
+    "mean": 1.0,
+    "std": 0.0
+  },
+  "runs": [
+    {
+      "seed": 11,
+      "action_samples": 16,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    },
+    {
+      "seed": 11,
+      "action_samples": 32,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    },
+    {
+      "seed": 11,
+      "action_samples": 64,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    },
+    {
+      "seed": 23,
+      "action_samples": 16,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    },
+    {
+      "seed": 23,
+      "action_samples": 32,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    },
+    {
+      "seed": 23,
+      "action_samples": 64,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    },
+    {
+      "seed": 37,
+      "action_samples": 16,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    },
+    {
+      "seed": 37,
+      "action_samples": 32,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    },
+    {
+      "seed": 37,
+      "action_samples": 64,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    },
+    {
+      "seed": 53,
+      "action_samples": 16,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    },
+    {
+      "seed": 53,
+      "action_samples": 32,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    },
+    {
+      "seed": 53,
+      "action_samples": 64,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    },
+    {
+      "seed": 71,
+      "action_samples": 16,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    },
+    {
+      "seed": 71,
+      "action_samples": 32,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    },
+    {
+      "seed": 71,
+      "action_samples": 64,
+      "direct_accuracy": 1.0,
+      "pretrained_accuracy": 1.0
+    }
+  ],
+  "summary": {
+    "16": {
+      "direct": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "pretrained": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "32": {
+      "direct": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "pretrained": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "64": {
+      "direct": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "pretrained": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    }
+  },
+  "aggregate_confusions": {
+    "16": {
+      "direct": [
+        [
+          2371,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2525,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2571,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2533
+        ]
+      ],
+      "pretrained": [
+        [
+          2371,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2525,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2571,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2533
+        ]
+      ]
+    },
+    "32": {
+      "direct": [
+        [
+          2371,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2525,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2571,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2533
+        ]
+      ],
+      "pretrained": [
+        [
+          2371,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2525,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2571,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2533
+        ]
+      ]
+    },
+    "64": {
+      "direct": [
+        [
+          2371,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2525,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2571,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2533
+        ]
+      ],
+      "pretrained": [
+        [
+          2371,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2525,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2571,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2533
+        ]
+      ]
+    }
+  },
+  "failures": {
+    "samples_16_seed_11": {
+      "direct": null,
+      "pretrained": null
+    },
+    "samples_32_seed_11": {
+      "direct": null,
+      "pretrained": null
+    },
+    "samples_64_seed_11": {
+      "direct": null,
+      "pretrained": null
+    },
+    "samples_16_seed_23": {
+      "direct": null,
+      "pretrained": null
+    },
+    "samples_32_seed_23": {
+      "direct": null,
+      "pretrained": null
+    },
+    "samples_64_seed_23": {
+      "direct": null,
+      "pretrained": null
+    },
+    "samples_16_seed_37": {
+      "direct": null,
+      "pretrained": null
+    },
+    "samples_32_seed_37": {
+      "direct": null,
+      "pretrained": null
+    },
+    "samples_64_seed_37": {
+      "direct": null,
+      "pretrained": null
+    },
+    "samples_16_seed_53": {
+      "direct": null,
+      "pretrained": null
+    },
+    "samples_32_seed_53": {
+      "direct": null,
+      "pretrained": null
+    },
+    "samples_64_seed_53": {
+      "direct": null,
+      "pretrained": null
+    },
+    "samples_16_seed_71": {
+      "direct": null,
+      "pretrained": null
+    },
+    "samples_32_seed_71": {
+      "direct": null,
+      "pretrained": null
+    },
+    "samples_64_seed_71": {
+      "direct": null,
+      "pretrained": null
+    }
+  }
+}

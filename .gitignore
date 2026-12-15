@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+stage2/source/个人参考资料/
+stage2/artifacts/cosmos_policy/cache/
+stage2_5/assignment1_basics/outputs/
+stage2_5/artifacts/day09/*latents.pt
+*.whl
